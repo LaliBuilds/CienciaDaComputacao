@@ -1,2 +1,5 @@
-# ciencia_computacao-semestre.1
-Projetos desenvolvidos no 1º semestre do curso de Ciência da Computação / UNEMAT
+# Ciência da Computação UNEMAT
+Projetos desenvolvidos durante o curso de Ciência da Computação / UNEMAT.
+
+## 1º Semestre
+### Algoritmos I
