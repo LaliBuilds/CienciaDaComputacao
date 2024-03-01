@@ -13,7 +13,7 @@ function main() {
     let perimeter = calcPerimeter(length, width);
 
     //Saída
-    console.log(`O perímetro é ${perimeter.toFixed(2)} metros.`)
+    console.log(`O perímetro é ${perimeter.toFixed(2)}.`)
 }
 
 //Chamando a função principal
