@@ -24,6 +24,6 @@ Escrevendo o algoritmo e o código:
 **parseFloat()** <br>
 Aprendi a utilizar essa função JavaScript, que "analisa um argumento de *string* e retorna um número de ponto flutuante (*float*) e tenta extrair e retornar um número da *string* de entrada. "Se a *string* de entrada começar com um número, a função *parseFloat()* analisará o maior número possível da *string* e retornará isso como um número. Se a *string* de entrada não começar com um número, *parseFloat()* retornará *NaN* (N*ot a Number*)."
 
-**`&{}`**
-Revisei sobre a utilização de *`&{}`* para fazer a interpolação da variável *perimeter* dentro da *string* que mostra o resultado do cálculo.
+**Interpolação com '&{}'** <br>
+Revisei sobre a utilização de *` &{} `* para fazer a interpolação da variável *perimeter* dentro da *string* que mostra o resultado do cálculo.
 
