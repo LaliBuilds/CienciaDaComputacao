@@ -15,10 +15,10 @@ Escrevendo o algoritmo e o código:
   - Teste de Compilação: [JavaScript Online Compiler](https://www.programiz.com/javascript/online-compiler/)
 
 ### 💭 Algoritmo
-<img src="https://github.com/lasilvadev/CienciaDaComputacao/assets/115965406/eb80beed-2cb1-4fd1-a05a-c12a8238941e" width="500px"/>
+<img src="https://github.com/lasilvadev/CienciaDaComputacao/blob/main/Semestre_1/Algoritmo_Programacao_I/Exercicios_01/01-CalculoPerimetro/CodeSnap_calcPerimetro__Algoritmo.png" width="500px"/>
 
 ### 🤖 Código
-<img src="https://github.com/lasilvadev/CienciaDaComputacao/assets/115965406/88b13bd0-d1f7-490b-a43e-edf31a6822ec" width="500px"/>
+<img src="https://github.com/lasilvadev/CienciaDaComputacao/blob/main/Semestre_1/Algoritmo_Programacao_I/Exercicios_01/01-CalculoPerimetro/CodeSnap_calcPerimetro__C%C3%B3digo.png" width="500px"/>
 
 ### 📚 Aprendizado
 **parseFloat()** <br>
