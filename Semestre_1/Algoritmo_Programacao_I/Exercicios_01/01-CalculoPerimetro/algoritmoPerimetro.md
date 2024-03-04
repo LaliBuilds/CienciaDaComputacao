@@ -1,13 +1,13 @@
-# Algoritmo: Perímetro
+# Algoritmo: Calculo Perímetro
 
 ## Início
 
-    Real comprimento, largura, perímetro
+    Número Real comprimento, largura, perímetro
+    Escrever o Título ("Calcule o perímetro de um retângulo ou quadrado")
     Escrever ("Comprimento: ")
     Ler (comprimento)
     Escrever ("Largura: ")
     Ler (largura)
-
     Perímetro = 2 * (comprimento + largura)
     Escrever ("Perímetro: ") //exibe perímetro calculado
 

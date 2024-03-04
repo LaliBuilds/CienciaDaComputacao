@@ -5,14 +5,17 @@ function calcPerimeter(length, width) {
 
 // Função para calcular o perímetro
 function main() {
-    //Entrada de dados
+    // Título
+    console.log("Calcule o perímetro de um retângulo ou quadrado");
+    
+    // Entrada de dados
     let length = parseFloat(prompt("Comprimento: "));
     let width = parseFloat(prompt("Largura: "));
 
-    //Processamento
+    // Processamento
     let perimeter = calcPerimeter(length, width);
 
-    //Saída
+    // Saída
     console.log(`O perímetro é ${perimeter.toFixed(2)}.`)
 }
 
