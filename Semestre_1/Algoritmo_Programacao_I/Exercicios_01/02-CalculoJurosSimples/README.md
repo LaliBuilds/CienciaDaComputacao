@@ -1,4 +1,4 @@
-# Conversor de Temperatura Celsius-Fahrenheit
+# Calculadora Juros Simples Acumulado
 Resposta ao Exercício 02, aula de Algoritmo e Laboratório de Programação I | Ciência da Computação UNEMAT 2024.1
 
 ### ✍🏻 Exercício:
