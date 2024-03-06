@@ -1,11 +1,9 @@
-Algoritmo: Quantidade de Vezes Valor Aumenta ou Diminui
+# Algoritmo: Quantidade de Vezes Valor Aumenta ou Diminui
 
 ## Início
 
     Real percentual, quantidadeVezes
 
-    Escreve ("Digite o valor original: ")
-    Ler (valor)
     Escreve ("Digite o percentual de correção: ")
     Ler (percentual)
 

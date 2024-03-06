@@ -1,4 +1,4 @@
-//Função para re
+//Função para calcular a quantidade de vezes
 function calcQuantity(percentual) {
     return calcQuantity = 1 + (percentual / 100);
 }
