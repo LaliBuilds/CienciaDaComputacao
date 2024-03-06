@@ -1,4 +1,4 @@
-# Conversor Celsius-Fahrenheit
+# Algoritmo: Conversor Celsius-Fahrenheit
 
 ## Início
     

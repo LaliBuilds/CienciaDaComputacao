@@ -1,4 +1,4 @@
-//Define o calculo dos juros simplesacumulados
+//Define o calculo dos juros simples acumulados
 function calcInterest(amount, interestRate, period) {
     //Converte porcentagem em decimal:
     interestRate = interestRate / 100;

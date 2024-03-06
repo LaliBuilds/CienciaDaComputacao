@@ -17,11 +17,8 @@ Escrevendo o algoritmo e o código:
   - Teste de Compilação: [JavaScript Online Compiler](https://www.programiz.com/javascript/online-compiler/)
 
 ### 💭 Algoritmo
-<img src="" width="500px"/>
+<img src="https://github.com/lasilvadev/CienciaDaComputacao/blob/main/Semestre_1/Algoritmo_Programacao_I/Exercicios_01/04-CalculoQuantidadeVezes/CodeSnap_Algoritmo__calcQuantidade.png" width="500px"/>
 
 ### 🤖 Código
-<img src="" width="500px"/>
-
-### 📚 Aprendizado
-
+<img src="https://github.com/lasilvadev/CienciaDaComputacao/blob/main/Semestre_1/Algoritmo_Programacao_I/Exercicios_01/04-CalculoQuantidadeVezes/CodeSnap_Codigo__calcQuantidade.png" width="500px"/>
 
