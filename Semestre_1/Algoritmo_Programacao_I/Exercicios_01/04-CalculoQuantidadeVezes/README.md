@@ -1,4 +1,4 @@
-# Conversor de Temperatura Celsius-Fahrenheit
+# Calculadora Quantidade de Vezes
 Resposta **IMCOMPLETA** ao Exercício 04, aula de Algoritmo e Laboratório de Programação I | Ciência da Computação UNEMAT 2024.1
 
 //Acredito que o cálculo está incorreto.
