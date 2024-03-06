@@ -1,5 +1,5 @@
 # Conversor de Temperatura Celsius-Fahrenheit
-Resposta **IMCOMPLETO** ao Exercício 04, aula de Algoritmo e Laboratório de Programação I | Ciência da Computação UNEMAT 2024.1
+Resposta **IMCOMPLETA** ao Exercício 04, aula de Algoritmo e Laboratório de Programação I | Ciência da Computação UNEMAT 2024.1
 
 //Acredito que o cálculo está incorreto.
 
