@@ -15,7 +15,7 @@ Escrevendo o algoritmo e o código:
   - Teste de Compilação: [JavaScript Online Compiler](https://www.programiz.com/javascript/online-compiler/)
 
 ### 💭 Algoritmo
-<img src="" width="500px"/>
+<img src="https://github.com/lasilvadev/CienciaDaComputacao/blob/main/Semestre_1/Algoritmo_Programacao_I/Exercicios_01/02-CalculoJurosSimples/CodeSnap__Algoritmo%20-%20Juros.png" width="500px"/>
 
 ### 🤖 Código
-<img src="" width="500px"/>
+<img src="https://github.com/lasilvadev/CienciaDaComputacao/blob/main/Semestre_1/Algoritmo_Programacao_I/Exercicios_01/02-CalculoJurosSimples/CodeSnap__C%C3%B3digo%20-%20Juros.png" width="500px"/>
