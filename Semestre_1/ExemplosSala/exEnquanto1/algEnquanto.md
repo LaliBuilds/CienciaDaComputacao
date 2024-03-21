@@ -10,5 +10,5 @@
 			Escrever (nro+1)
 		Fim
 	Fim
-    
+
 ## Fim
