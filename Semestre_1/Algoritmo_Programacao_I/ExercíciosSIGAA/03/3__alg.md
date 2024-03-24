@@ -1,0 +1,5 @@
+# ALG: AnaliseValores
+
+## INÍCIO
+
+## FIM

@@ -1,31 +1,48 @@
-# ALG: AREA_GEOMETRIA
+# ALG: AreaGeometria
+
 ## INÍCIO
+
     REAL baseMaior, baseMenor, diagMaior, diagMenor, base, altura, area
+    INTEIRO opcao, areaTrap, areaLos, areaRet
 
-    LER (baseMaior)
-    LER (baseMenor)
-    LER (diagMaior)
-    LER (diagMenor)
-    LER (base)
-    LER (altura)
-    LER (area)
-    LER (opção)
+    ESCREVER ("Escolha qual figura geométrica plana deseja calcular a área:")
+    ESCREVER ("1. Trapézio")
+    ESCREVER ("2. Losango")
+    ESCREVER ("3. Retângulo")
+    LER (opcao)
 
-    ESCREVE ("Escolha qual figura geométrica plana para calcular a área")
-    ESCOLHA (opção)
+    ESCOLHA (opcao)
         Caso 1:
+            ESCREVER ("Digite o valor da base maior: ")
+            LER (baseMaior)
+            ESCREVER ("Digite o valor da base menor: ")
+            LER (baseMenor)
+            ESCREVER ("Digite o valor da altura: ")
+            LER (altura)
             areaTrap = ((baseMaior + baseMenor) * altura) / 2
+            ESCREVER ("A área do trapézio é: ", areaTrap)
         Caso 2:
+            ESCREVER ("Digite o valor da diagonal maior: ")
+            LER (diagMaior)
+            ESCREVER ("Digite o valor da diagonal menor: ")
+            LER (diagMenor)
             areaLos = (diagMaior * diagMenor) / 2
-        Caso 3: 
+            ESCREVER ("A área do losango é: ", areaLos)
+        Caso 3:
+            ESCREVER ("Digite o valor da base: ")
+            LER (base)
+            ESCREVER ("Digite o valor da altura: ")
+            LER (altura)
             areaRet = base * altura
-    
-    SE (areaTrap > areaLos & areaRet)
-        ESCREVER ("Area do trapézio é a maior.")
-    SENÃO SE (areaLos > areaRet)
-        ESCREVER ("Area do losango é a maior.")
+            ESCREVER ("A área do retângulo é: ", areaRet)
+        CASO CONTRÁRIO:
+            ESCREVER ("Opção inválida.")
+
+    SE (areaTrap > areaLos E areaTrap > areaRet) ENTAO
+        ESCREVER ("A área do trapézio é a maior.")
+    SENÃO SE (areaLos > areaRet) ENTAO
+        ESCREVER ("A área do losango é a maior.")
     SENÃO
-        ESCREVER ("Area do retângulo é a maior.")
-    FIM SE
+        ESCREVER ("A área do retângulo é a maior.")
 
 ## FIM
