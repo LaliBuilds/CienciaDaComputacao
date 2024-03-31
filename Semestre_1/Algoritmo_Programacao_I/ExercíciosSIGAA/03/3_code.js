@@ -10,8 +10,8 @@ function analiseValores() {
     while (contador < 10) {
         //Entrada de dados
         let valor = parseInt(prompt("Digite um valor:"));
-        //Processamento
-        // Verificando se o valor é válido: positivo e maior que 200:
+        //Processamento do valor
+        // Verifica se o valor é válido: positivo e maior que 200
         if (valor > 200 && !isNaN(valor)) {
             valores.push(valor);
             soma += valor;
@@ -29,7 +29,7 @@ function analiseValores() {
     //Processamento da média
     let media = soma / 10;
     // Saída de dados
-    console.log("Resultado\n")
+    console.log("\nResultado\n")
     console.log("Média dos 10 valores:", media);
     console.log("Soma dos 10 valores:", soma);
     console.log("Maior valor:", maiorValor);

@@ -10,21 +10,22 @@
         ESCREVER ("Digite um valor: ")
         LER (valor)
 
-        SE (valor > 200) ENTÃO
-        valores[contador+1] = valor
-        soma = soma + valor
+        SE (valor for numérico) ENTÃO
+            SE (valor > 200) ENTÃO
+            valores(contador+1) = valor
+            soma = soma + valor
 
-        SE (valor > maiorValor) ENTÃO
-            maiorValor = valor
-        FIM SE
+            SE (valor > maiorValor) ENTÃO
+                maiorValor = valor
+            FIM SE
 
-        SE (valor < menorValor) ENTÃO
-            menorValor = valor
-        FIM SE
-        contador = contador + 1
+            SE (valor < menorValor) ENTÃO
+                menorValor = valor
+            FIM SE
+            contador = contador + 1
     FIM ENQUANTO
 
-    media - soma / 10   
+    media = soma / 10   
 
     ESCREVER ("Média dos 10 valores: ", media)
     ESCREVER ("Soma dos 10 valores: ", soma)
