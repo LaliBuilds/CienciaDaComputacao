@@ -1,5 +1,6 @@
+// Função principal
 function progressaoAritmetica() {
-    //Entrada de dados
+    // Entrada de dados
     let primeiroTermo = parseInt(prompt("Digite o valor do primeiro termo: "));
     let diferencaComum = parseInt(prompt("Digite a diferença comum: "));
     let numeroTermos = parseInt(prompt("Defina o número de termos: "));
@@ -14,5 +15,5 @@ function progressaoAritmetica() {
         contador++;
     }
 }
-//Chamando a função principal
+// Chamando a função principal
 progressaoAritmetica();

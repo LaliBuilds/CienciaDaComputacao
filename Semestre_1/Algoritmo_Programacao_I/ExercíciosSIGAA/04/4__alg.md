@@ -1,5 +1,4 @@
 # ALG: ProgressaoAritmetica
-
 ## INÍCIO
     REAL primeiroTermo, diferencaComum, numeroTermos
     termoAtual = primeiroTermo
