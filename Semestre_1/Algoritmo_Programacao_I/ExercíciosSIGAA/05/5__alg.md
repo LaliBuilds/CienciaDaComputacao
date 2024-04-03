@@ -29,3 +29,15 @@
 
     ESCREVER ("A média ponderada é: ", media)
 ## Fim
+
+
+// Exemplo Professor:
+// Algoritmo com pesos já definidos
+
+# ALG: MedPond
+## INÍCIO
+    REAL n1, n2, n3, n4, n5, mP
+    LER (n1, n2, n3, n4, n5)
+    mp = ((n1 * 10%) + (n2 * 10%) + (n3 * 20%) + (n4 * 30%) + (n5 * 30%)) / (p1 + p2 + p3 + p4 + p5)
+    ESCREVER (mP)
+## FIM

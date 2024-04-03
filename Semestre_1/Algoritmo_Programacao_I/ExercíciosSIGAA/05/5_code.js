@@ -29,3 +29,6 @@ function main() {
 
 // Chamando função principal
 main();
+
+
+//refazer como o exemplo do professor
