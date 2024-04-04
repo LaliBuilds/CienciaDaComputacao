@@ -21,13 +21,17 @@ function areaGeometria() {
     console.log(`A área do retângulo é: ${areaRet}. \n`)
     // Análise das áreas
     console.log("Resultado:")
-    if (areaTrap > areaLos && areaTrap > areaRet) {
+    if (areaTrap == 0 && areaLos == 0 && areaRet == 0) {
+        console.log("Não há area maior.")
+    } else if (areaTrap > areaLos && areaTrap > areaRet) {
         console.log("A área do trapézio é a maior.")
     } else if (areaLos > areaRet) {
         console.log("A área do losango é a maior.")
     } else {
         console.log("A área do retângulo é a maior.")
     }
+
+    
 }
 // Chamando a função principal
 areaGeometria();
