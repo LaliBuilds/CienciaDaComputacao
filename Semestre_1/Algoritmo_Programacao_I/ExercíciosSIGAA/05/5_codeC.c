@@ -30,7 +30,7 @@ int main() {
     } while (n5 <= 0 || n5 > 10);
 
     // Processamento
-    mP = ((n1 * 0.1) + (n2 * 0.1) + (n3 * 0.2) + (n4 * 0.3) + (n5 * 0.3)) / (p1 + p2 + p3 + p4 + p5);
+    mP = ((n1 * 0.1) + (n2 * 0.1) + (n3 * 0.2) + (n4 * 0.3) + (n5 * 0.3));
 
     //Saída de Dados
     printf("A média ponderada é %.2f", mP);
