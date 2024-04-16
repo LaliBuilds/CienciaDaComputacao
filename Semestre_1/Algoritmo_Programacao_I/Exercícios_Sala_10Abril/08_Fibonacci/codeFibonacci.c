@@ -6,7 +6,7 @@ int main() {
         printf("Nº de elementos: ");
         scanf("%d", &n);
     } while (n < 1);
-    if(n==1) //quando só tem uma instrução, não precisa abrir chave {}
+    if(n==1) //quando só tem uma instrução, não precisa abrir chave 
         printf("1");
     else {
         for (i = 1; i<=n, i++) {
