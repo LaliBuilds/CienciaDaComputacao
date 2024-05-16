@@ -1,0 +1,1 @@
+//Sempre que houver uma multiplicação de matriz.

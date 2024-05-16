@@ -1,6 +1,7 @@
 {
     "C_Cpp.errorSquiggles": "disabled",
     "files.associations": {
-        "1_code.C": "cpp"
+        "1_code.C": "cpp",
+        "diagonal.C": "cpp"
     }
 }
