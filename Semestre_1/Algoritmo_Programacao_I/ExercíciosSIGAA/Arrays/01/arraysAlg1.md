@@ -1,5 +1,5 @@
-# ALG: VetorCircularAnti
-    REAL valores[4] = {0, 0, 0, 0}
+# ALG: FilaCircularAnti-H
+    REAL fila[4]
     INTEIRO i = 0
     CHAR saida = 'n'
     FAÇA
@@ -17,3 +17,17 @@
         ESCREVER(valores[j], " ")
     FIMPARA
 FIM
+
+// Algoritmo Correção - Berndt:
+
+# ALG: FCAntiH
+    REAL fila[5], v
+    INTEIRO i = 4
+    PARA i = 4 ATÉ 0 ENTÃO
+        LER(v)
+        fila[i] = v
+        SE (i == 0)
+            i = 4
+        FIMSE
+    FIMPARA
+# FIM

@@ -29,3 +29,29 @@ int main() {
 
     return 0;
 }
+
+
+//CODIGO BERNDT:
+#include <stdio.h>
+int main() {
+    float fila[5];
+    float v;
+    int i = 4; 
+    int j;
+
+    while (i >= 0)
+    {
+        printf("Digite um valor: ");
+        scanf("%f", &v);
+        if (v == 0)
+            break; //break para condição, mas tem prosseguimento | exit sai do programa | return sai da função específica
+            fila[i] = v;
+
+        if (i == 0)
+            i = 4;
+            i--;
+    }
+    for (j = 4; j >= 0; j--)
+        printf("%.2f ", fila[j]);
+    return 0;
+}
