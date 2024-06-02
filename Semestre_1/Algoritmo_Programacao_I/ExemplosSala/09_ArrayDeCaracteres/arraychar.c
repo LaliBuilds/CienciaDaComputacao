@@ -31,4 +31,3 @@ Boa noite! Vamos estudar cadeia de caractres?
 BOA NOITE! VAMOS ESTUDAR CADEIA DE CARACTRES?
 
 boa noite! vamos estudar cadeia de caractres? */
-
