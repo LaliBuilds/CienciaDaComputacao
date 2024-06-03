@@ -1,5 +1,4 @@
 //Código para a classificação de valores (positivos e negativos) dentro de um vetor.
-
 #include <stdio.h>
 int main(){
 	float valores[10];
