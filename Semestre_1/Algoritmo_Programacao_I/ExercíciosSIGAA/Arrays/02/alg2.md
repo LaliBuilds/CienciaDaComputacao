@@ -1,3 +1,5 @@
+Construir um algoritmo e um programa, que classifique três produtos pela sua sua cor e um vetor de 20 posições. Ao final é pretendido saber a quantidade de produtos de cada cor contido no vetor. Ler o vetor para determinar a quantidade de produtos de cada cor. 
+
 # ALG: ClassificaCor
     CARACTER cor[3]
     INTEIRO produtos[20]
