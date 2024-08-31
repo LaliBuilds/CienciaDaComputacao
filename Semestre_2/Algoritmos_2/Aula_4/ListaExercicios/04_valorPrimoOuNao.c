@@ -32,15 +32,18 @@ bool isPrime(int numero) {
         return false;
     } else if (numero <= 3) {
         return true;
-    } else if (numero % 2 == 0 || numero % 3 == 0) {
+    } else if (numero % 2 == 0 || numero % 3 == 0) { 
+        // se o número for divisível por 2 ou 3, ele não é primo
         return false;
     }
-    int i = 5;
+    int i = 5; // inicia a verificação a partir do número 5
+
     while (i * i <= numero) {
         if (numero % i == 0 || numero % (i + 2) == 0) {
+            // se o número for divisível por 5 ou 5 + 2, ele não é primo
             return false;
         }
-        i += 6;
+        i += 6; // incrementa o valor de i em 6
     }
     return true;
 }
@@ -56,3 +59,10 @@ int main() {
     }
     return 0;
 }
+
+
+// A formula funciona da seguinte maneira:
+// 1. Se o número for menor ou igual a 1, ele não é primo.
+// 2. Se o número for menor ou igual a 3, ele é primo.
+// 3. Se o número for divisível por 2 ou 3, ele não é primo.
+// 4. Se o número for divisível por 5 ou 5 + 2, ele não é primo.
