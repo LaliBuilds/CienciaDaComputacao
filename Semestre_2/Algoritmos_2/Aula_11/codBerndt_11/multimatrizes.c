@@ -15,7 +15,7 @@ int* matI(unsigned int);
 void criamatrizes(unsigned int*,const char*,...);
 //int inicializarmatrizes(const char*,...);
 
-// Função principal
+
 int main(){
 float *x=NULL;
 float *y=NULL;
@@ -40,7 +40,7 @@ void criamatrizes(unsigned int* t, const char* formato,...){
 	unsigned int* tt=t;
 	const char *ptr = formato;//ponteiro para percorrer a string de formato
 	va_start(args,formato);
-	while (*ptr != '\0') {
+	 while (*ptr != '\0') {
 		 if (*ptr == '%' && *(ptr + 1) != '\0') {
 			 ptr++; // Avança para o especificador de tipo
 			if(*ptr=='d'){
