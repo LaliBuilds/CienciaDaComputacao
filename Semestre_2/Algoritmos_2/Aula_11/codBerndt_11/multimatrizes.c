@@ -2,12 +2,16 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <ctype.h>
+
+/* Macro para determinar o tipo de variável
+	Criada pela diretiva de derivação typeof
+*/
 #define typeof(var) _Generic( (var),\
 char: 0,\
-int: 1,\
+int: 1,\ 
 float: 2,\
-char *: 3,\
-void *: 4,\
+char *: 3,\  
+void *: 4,\ 
 double: 5,\
 default: 6)
 
@@ -40,7 +44,7 @@ void criamatrizes(unsigned int* t, const char* formato,...){
 	unsigned int* tt=t;
 	const char *ptr = formato;//ponteiro para percorrer a string de formato
 	va_start(args,formato);
-	 while (*ptr != '\0') {
+	while (*ptr != '\0') {
 		 if (*ptr == '%' && *(ptr + 1) != '\0') {
 			 ptr++; // Avança para o especificador de tipo
 			if(*ptr=='d'){
@@ -58,8 +62,11 @@ void criamatrizes(unsigned int* t, const char* formato,...){
 					char* caux=(char*)malloc(sizeof(char)*(*tt++));
 					*cptr=caux;
 			}
-		 }
-		 ptr++;
+		}
+		ptr++;
 	}
 	va_end(args);
 }
+
+
+//atividade: inicializar a matriz

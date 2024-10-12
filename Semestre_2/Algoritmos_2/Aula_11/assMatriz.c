@@ -37,5 +37,14 @@ void createMatrix(unsigned int *, const char *, float *, ...)
                 *fptr = faux;
             }
         }
+        for (int i = 0; i < 20; i++) {
+            y[i] = i * 2.5 + 0.5; //No caso de ser float 
+        }
+
+        for (int i = 0; i < 20; i++) {
+            printf("%f\n", y[i]);
+        }
+
     }
+    return 0;
 }
