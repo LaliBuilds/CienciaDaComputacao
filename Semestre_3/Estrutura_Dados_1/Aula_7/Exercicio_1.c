@@ -1,25 +1,25 @@
+/* === Exercícios Lista Duplamente Encadeada === */
+//Larissa Camargo Machado Silva
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
 typedef struct cel celula;
-struct cel
-{
+struct cel{
     int dado;
     struct cel *prox;
     struct cel *ant;
 };
 
-celula *criaLista()
-{
+celula *criaLista(){
     celula *p = malloc(sizeof(celula));
     p->prox = NULL;
     p->ant = NULL;
     return p;
 }
 
-void inicializaLista(celula *p)
-{
+void inicializaLista(celula *p){
     celula *q = p;
     for (int i = 0; i < 5; i++)
     {
@@ -34,8 +34,7 @@ void inicializaLista(celula *p)
 
 /* ==================EXERCÍCIOS==================*/
 //1. Faça uma função que elimine o primeiro elemento da lista, se o mesmo existir.
-void removePrimeiro(celula *p)
-{
+void removePrimeiro(celula *p){
     celula *q = p->prox;
     if (q != NULL)
     {
@@ -46,8 +45,7 @@ void removePrimeiro(celula *p)
     }
 }
 // 2. Faça uma função que elimine o segundo elemento da lista, se o mesmo existir.
-void removeSegundo(celula *p)
-{
+void removeSegundo(celula *p){
     celula *q = p->prox;
     if (q != NULL && q->prox != NULL)
     {
@@ -59,8 +57,7 @@ void removeSegundo(celula *p)
     }
 }
 // 3. Faça uma função que elimine o último elemento da lista, se o mesmo existir.
-void removeUltimo(celula *p)
-{
+void removeUltimo(celula *p){
     celula *q = p;
     while (q->prox != NULL)
         q = q->prox;
@@ -73,8 +70,7 @@ void removeUltimo(celula *p)
 /* 4. Faça uma função genérica que elimine um determinado elemento de uma lista. Deverá ser
 fornecido o número do elemento a ser eliminado. Pode ser que a lista não contenha este elemento.
 Por Exemplo, a lista tem 10 nodos e deseja-se eliminar o nodo de número 11. */
-void removeElemento(int x, celula *p)
-{
+void removeElemento(int x, celula *p){
     celula *q = p->prox;
     while (q != NULL && q->dado != x)
         q = q->prox;
@@ -91,8 +87,7 @@ void removeElemento(int x, celula *p)
 função deverá receber a lista, a informação e a posição em que a nova informação será incluída.
 Caso a posição seja maior que o número de elementos atualmente existentes na lista, a mesma
 deverá ser incluída no final. Considere a possibilidade da lista no início estar vazia. */
-void inserePosicao(int x, int pos, celula *p)
-{
+void inserePosicao(int x, int pos, celula *p){
     celula *nova = malloc(sizeof(celula));
     nova->dado = x;
 
@@ -108,8 +103,7 @@ void inserePosicao(int x, int pos, celula *p)
 }
 
 /* Final */
-void imprime(celula *p)
-{
+void imprime(celula *p){
     celula *q = p->prox;
     printf("Lista: ");
     while (q != NULL)
@@ -120,8 +114,7 @@ void imprime(celula *p)
     printf("\n");
 }
 
-void menu(celula *p)
-{
+void menu(celula *p){
     int op, x, pos;
     do
     {
@@ -170,8 +163,7 @@ void menu(celula *p)
     } while (op != 0);
 }
 
-void liberaLista(celula *p)
-{
+void liberaLista(celula *p){
     celula *q = p;
     while (q != NULL)
     {
@@ -181,11 +173,10 @@ void liberaLista(celula *p)
     }
 }
 
-int main()
-{
+int main(){
     celula *lista = criaLista();
     inicializaLista(lista);
     menu(lista);
-    liberaLista(lista); // Aqui sim, no lugar certo!
+    liberaLista(lista);
     return 0;
 }
