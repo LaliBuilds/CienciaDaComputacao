@@ -1,0 +1,206 @@
+/* ==========================================================================================
+Trabalho de Estrutura de Dados 1 - Deque com Vetor
+- Discentes: Larissa Camargo M. Silva e Gleice Kellen Delfino de Andrade
+- Descrição: Implementação de um Deque (Double-Ended Queue) utilizando vetor.
+========================================================================================== */
+
+#include <stdio.h>
+#include <stdlib.h>
+
+#define MAX 100
+
+// Códigos ANSI para cores
+#define RED "\033[31m"
+#define GREEN "\033[32m"
+#define YELLOW "\033[33m"
+#define CYAN "\033[36m"
+#define RESET "\033[0m"
+
+typedef struct
+{
+    int dados[MAX];
+    int inicio;
+    int fim;
+    int tamanho;
+} Deque;
+
+void inicioDeque(Deque *D)
+{
+    D->inicio = 0;
+    D->fim = 0;
+    D->tamanho = 0;
+}
+
+int vazia(Deque *D)
+{
+    return D->tamanho == 0;
+}
+
+int cheia(Deque *D)
+{
+    return D->tamanho == MAX;
+}
+
+int tamanho(Deque *D)
+{
+    return D->tamanho;
+}
+
+int primeiro(Deque *D)
+{
+    if (!vazia(D))
+    {
+        return D->dados[D->inicio];
+    }
+    return -1;
+}
+
+int ultimo(Deque *D)
+{
+    if (!vazia(D))
+    {
+        return D->dados[(D->fim - 1 + MAX) % MAX];
+    }
+    return -1;
+}
+
+void insereInicio(Deque *D, int x)
+{
+    if (cheia(D))
+    {
+        printf(RED "Deque cheio.\n" RESET);
+        return;
+    }
+    D->inicio = (D->inicio - 1 + MAX) % MAX;
+    D->dados[D->inicio] = x;
+    D->tamanho++;
+    printf(GREEN "Valor inserido no início com sucesso.\n" RESET);
+}
+
+void insereUltimo(Deque *D, int x)
+{
+    if (cheia(D))
+    {
+        printf(RED "Deque cheio.\n" RESET);
+        return;
+    }
+    D->dados[D->fim] = x;
+    D->fim = (D->fim + 1) % MAX;
+    D->tamanho++;
+    printf(GREEN "Valor inserido no final com sucesso.\n" RESET);
+}
+
+void removeInicio(Deque *D)
+{
+    if (vazia(D))
+    {
+        printf(RED "Deque vazio.\n" RESET);
+        return;
+    }
+    D->inicio = (D->inicio + 1) % MAX;
+    D->tamanho--;
+    printf(YELLOW "Valor removido do início.\n" RESET);
+}
+
+void removeUltimo(Deque *D)
+{
+    if (vazia(D))
+    {
+        printf(RED "Deque vazio.\n" RESET);
+        return;
+    }
+    D->fim = (D->fim - 1 + MAX) % MAX;
+    D->tamanho--;
+    printf(YELLOW "Valor removido do final.\n" RESET);
+}
+
+void listarDeque(Deque *D)
+{
+    if (vazia(D))
+    {
+        printf(RED "Deque vazio.\n" RESET);
+        return;
+    }
+    printf(CYAN "Conteúdo do deque: " RESET);
+    int i, idx = D->inicio;
+    for (i = 0; i < D->tamanho; i++)
+    {
+        printf("%d ", D->dados[idx]);
+        idx = (idx + 1) % MAX;
+    }
+    printf("\n");
+}
+
+void limparDeque(Deque *D)
+{
+    inicioDeque(D);
+    printf(YELLOW "Deque limpo com sucesso.\n" RESET);
+}
+
+int main()
+{
+    Deque D;
+    inicioDeque(&D);
+
+    int opcao, valor;
+
+    do
+    {
+        printf("\n" CYAN "=== MENU DEQUE ===" RESET "\n");
+        printf("1. Inserir valor no " GREEN "início" RESET "\n");
+        printf("2. Inserir valor no " GREEN "final" RESET "\n");
+        printf("3. Remover valor do " YELLOW "início" RESET "\n");
+        printf("4. Remover valor do " YELLOW "final" RESET "\n");
+        printf("5. " CYAN "Listar conteúdo" RESET "\n");
+        printf("6. " RED "Remover todos os valores" RESET "\n");
+        printf("7. " RED "Sair" RESET "\n");
+        printf("8. " CYAN "Ver primeiro e último elemento" RESET "\n");
+        printf("Escolha uma opção: ");
+        scanf("%d", &opcao);
+
+        switch (opcao)
+        {
+        case 1:
+            printf("Digite o valor: ");
+            scanf("%d", &valor);
+            insereInicio(&D, valor);
+            break;
+        case 2:
+            printf("Digite o valor: ");
+            scanf("%d", &valor);
+            insereUltimo(&D, valor);
+            break;
+        case 3:
+            removeInicio(&D);
+            break;
+        case 4:
+            removeUltimo(&D);
+            break;
+        case 5:
+            listarDeque(&D);
+            break;
+        case 6:
+            limparDeque(&D);
+            break;
+        case 7:
+            printf(GREEN "Encerrando o programa. Até mais!\n" RESET);
+            break;
+        case 8:
+            if (vazia(&D))
+            {
+                printf(RED "Deque vazio.\n" RESET);
+            }
+            else
+            {
+                printf(CYAN "Primeiro elemento: %d\n" RESET, primeiro(&D));
+                printf(CYAN "Último elemento: %d\n" RESET, ultimo(&D));
+            }
+            break;
+        default:
+            printf(RED "Opção inválida.\n" RESET);
+        }
+
+    } while (opcao != 7);
+
+    return 0;
+}
